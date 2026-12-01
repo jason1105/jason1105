@@ -116,9 +116,9 @@
 
 <!-- Digest headline auto-fetched from jason1105.github.io/ai-weekly-digest -->
 
-**[Nvidia Reinstates Jensen Huang as CEO](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 47 周）
+**[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 48 周）
 
-> 英伟达重新任命黄仁勋为CEO，反映AI算力竞争进入关键阶段。高管变动可能影响GPU路线、CUDA生态与供应链策略；开发者需关注后续产品节奏、定价及AI基础设施投资方向。
+> Nvdriver 是面向 Nvidia GPU 的净室开源 Rust Linux 内核驱动，获高分关注。它为 Linux 用户提供闭源驱动之外的新选择，也展示 Rust 进入内核驱动开发的可行性，值得关注兼容性、性能与上游协作进展。
 
 ---
 
@@ -136,7 +136,7 @@
   <sub>
     🤖 Auto-updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a>
     &nbsp;·&nbsp;
-    ⏰ Last updated: <b>2026-11-30 17:57 UTC</b>
+    ⏰ Last updated: <b>2026-12-01 08:21 UTC</b>
     &nbsp;·&nbsp;
     ⭐ Total stars: <b>14</b>
   </sub>
