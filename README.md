@@ -116,9 +116,9 @@
 
 <!-- Digest headline auto-fetched from jason1105.github.io/ai-weekly-digest -->
 
-**[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 48 周）
+**[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 49 周）
 
-> Nvdriver 是面向 Nvidia GPU 的净室开源 Rust Linux 内核驱动，获高分关注。它为 Linux 用户提供闭源驱动之外的新选择，也展示 Rust 进入内核驱动开发的可行性，值得关注兼容性、性能与上游协作进展。
+> Linux 4.11 以来未授权用户可劫持 TCP 端口，影响多租户隔离与本地提权边界。开发者应关注内核补丁、端口复用策略和容器网络配置。
 
 ---
 
@@ -136,7 +136,7 @@
   <sub>
     🤖 Auto-updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a>
     &nbsp;·&nbsp;
-    ⏰ Last updated: <b>2026-12-07 18:01 UTC</b>
+    ⏰ Last updated: <b>2026-12-08 09:15 UTC</b>
     &nbsp;·&nbsp;
     ⭐ Total stars: <b>14</b>
   </sub>
