@@ -116,9 +116,9 @@
 
 <!-- Digest headline auto-fetched from jason1105.github.io/ai-weekly-digest -->
 
-**[Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 49 周）
+**[DeepSeek-v4.1-Flash-1214](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 50 周）
 
-> Linux 4.11 以来未授权用户可劫持 TCP 端口，影响多租户隔离与本地提权边界。开发者应关注内核补丁、端口复用策略和容器网络配置。
+> DeepSeek 更新 v4.1-Flash-1214，主打高吞吐低成本推理，HN 热度破两千，反映开发者对高性价比模型的强烈需求。建议实测其 API 价格、上下文与工具调用，评估是否迁移现有应用。
 
 ---
 
@@ -136,7 +136,7 @@
   <sub>
     🤖 Auto-updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a>
     &nbsp;·&nbsp;
-    ⏰ Last updated: <b>2026-12-14 11:50 UTC</b>
+    ⏰ Last updated: <b>2026-12-15 09:15 UTC</b>
     &nbsp;·&nbsp;
     ⭐ Total stars: <b>14</b>
   </sub>
