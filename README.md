@@ -116,9 +116,9 @@
 
 <!-- Digest headline auto-fetched from jason1105.github.io/ai-weekly-digest -->
 
-**[DeepSeek-v4.1-Flash-1214](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 50 周）
+**[4k malicious agent skills on skills.sh deliver a Windows infostealer](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 51 周）
 
-> DeepSeek 更新 v4.1-Flash-1214，主打高吞吐低成本推理，HN 热度破两千，反映开发者对高性价比模型的强烈需求。建议实测其 API 价格、上下文与工具调用，评估是否迁移现有应用。
+> 安全研究披露 skills.sh 上约 4000 个恶意 Agent 技能可投递 Windows 信息窃取器，暴露 AI 技能供应链风险。开发者应审计第三方技能来源、权限与安装脚本，避免在本地或 CI 中盲目运行。
 
 ---
 
@@ -136,7 +136,7 @@
   <sub>
     🤖 Auto-updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a>
     &nbsp;·&nbsp;
-    ⏰ Last updated: <b>2026-12-21 13:56 UTC</b>
+    ⏰ Last updated: <b>2026-12-21 23:56 UTC</b>
     &nbsp;·&nbsp;
     ⭐ Total stars: <b>14</b>
   </sub>
