@@ -116,9 +116,9 @@
 
 <!-- Digest headline auto-fetched from jason1105.github.io/ai-weekly-digest -->
 
-**[4k malicious agent skills on skills.sh deliver a Windows infostealer](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 51 周）
+**[Major breach of Ansible's official registry](https://jason1105.github.io/ai-weekly-digest/)**（2026 第 52 周）
 
-> 安全研究披露 skills.sh 上约 4000 个恶意 Agent 技能可投递 Windows 信息窃取器，暴露 AI 技能供应链风险。开发者应审计第三方技能来源、权限与安装脚本，避免在本地或 CI 中盲目运行。
+> Ansible Galaxy 官方注册表遭重大入侵，可能波及大量依赖官方角色的自动化流水线。开发者应立即审计近期部署、核对角色校验和并轮换相关令牌，这是软件供应链信任的又一次警示。
 
 ---
 
@@ -136,7 +136,7 @@
   <sub>
     🤖 Auto-updated every 6 hours by <a href=".github/workflows/update-readme.yml">GitHub Actions</a>
     &nbsp;·&nbsp;
-    ⏰ Last updated: <b>2026-12-28 15:16 UTC</b>
+    ⏰ Last updated: <b>2026-12-29 01:23 UTC</b>
     &nbsp;·&nbsp;
     ⭐ Total stars: <b>14</b>
   </sub>
